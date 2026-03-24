@@ -1,0 +1,14 @@
+{
+  "name": "github",
+  "description": "GitHub: repos, issues, PRs, code search",
+  "command": "npx",
+  "args": ["-y", "@modelcontextprotocol/server-github"],
+  "env": {
+    "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_TOKEN}"
+  },
+  "setup": [
+    "1. Go to https://github.com/settings/tokens",
+    "2. Create personal access token with repo/read scope",
+    "3. Add GITHUB_TOKEN to .env"
+  ]
+}

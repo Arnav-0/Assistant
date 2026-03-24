@@ -1,0 +1,15 @@
+{
+  "name": "notion",
+  "description": "Notion workspace: search, create/update pages, query databases",
+  "command": "npx",
+  "args": ["-y", "@notionhq/notion-mcp-server"],
+  "env": {
+    "NOTION_TOKEN": "${NOTION_API_KEY}"
+  },
+  "setup": [
+    "1. Go to https://www.notion.so/profile/integrations",
+    "2. Create internal integration, copy API token (ntn_...)",
+    "3. Share relevant Notion pages/databases with the integration",
+    "4. Add NOTION_API_KEY to .env"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "spotify",
+  "description": "Spotify music control: play, pause, skip, search, playlists, queue",
+  "command": "node",
+  "args": ["./spotify-mcp-server/build/index.js"],
+  "env": {
+    "SPOTIFY_CLIENT_ID": "${SPOTIFY_CLIENT_ID}",
+    "SPOTIFY_CLIENT_SECRET": "${SPOTIFY_CLIENT_SECRET}",
+    "SPOTIFY_REDIRECT_URI": "http://127.0.0.1:8888/callback"
+  },
+  "setup": [
+    "1. Go to https://developer.spotify.com/dashboard",
+    "2. Create app, set redirect URI to http://127.0.0.1:8888/callback",
+    "3. Clone: git clone https://github.com/marcelmarais/spotify-mcp-server",
+    "4. Build: cd spotify-mcp-server && npm install && npm run build",
+    "5. Add SPOTIFY_CLIENT_ID and SPOTIFY_CLIENT_SECRET to .env",
+    "6. Requires Spotify Premium for playback control"
+  ]
+}

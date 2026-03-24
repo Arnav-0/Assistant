@@ -1,0 +1,16 @@
+{
+  "name": "home_assistant",
+  "description": "Smart home control: lights, climate, locks, automations via Home Assistant",
+  "command": "uvx",
+  "args": ["hass-mcp"],
+  "env": {
+    "HA_URL": "http://homeassistant.local:8123",
+    "HA_TOKEN": "${HOME_ASSISTANT_TOKEN}"
+  },
+  "setup": [
+    "1. Have Home Assistant running (local or remote)",
+    "2. Go to HA Profile → Long-Lived Access Tokens → Create Token",
+    "3. Add HOME_ASSISTANT_TOKEN to .env",
+    "4. Alternative: use official HA MCP integration (HA v2026.3+)"
+  ]
+}
